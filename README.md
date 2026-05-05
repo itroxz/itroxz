@@ -15,14 +15,12 @@
 ```python
 samuel = {
     "localização":  "São Paulo, Brasil 🇧🇷",
-    "status":       "Transformando café em código desde sempre ☕",
     "interesses":   ["Broadcast 📡", "Negócios 💼", "Games 🎮"],
     "filosofia":    "Se funciona, não mexa. Se não funciona... boa sorte.",
-    "bug_favorito": "É feature, não bug. Confie.",
 }
 ```
 
-> _"Meu código funciona perfeitamente na minha máquina. Posso mandar a máquina junto?"_ 🤡
+> _"Meu código funciona perfeitamente no meu pc."_ 🤡
 
 ---
 
